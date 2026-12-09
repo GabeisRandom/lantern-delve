@@ -38,6 +38,7 @@ Lantern Delve turns homework time into fuel for an adventure.
 - ✅ The Study tab works without Claude too (offline, in the browser copy, or when Claude doesn't answer): it reads the assignment's PDFs, Word files and slides itself and makes definition, multiple-choice and fill-in-the-blank questions; Teach Wick checks explanations against your cards; Unstuck gives hints that fit the kind of problem (code, math, writing, reading) and shows cards that might help. Cards can be fixed with ✏️, and it all fits on a phone screen
 - ✅ Habits: things to keep doing on set days, like an hour of language learning, chess practice or reading an ebook. There are no steps: start one from the Today tab and Wick keeps you on it until you hit your time for the day. Claude's focus checks judge your windows against the habit (chess sites count for chess, Spanish shows for Spanish), sites a habit names stay unblocked during it, and streaks only count the days you picked. Habits like the gym just get checked off (✓, no session needed), any habit can be checked off for the day without a session, and assignments can be marked finished in one click
 - ✅ The study buddy window no longer turns grey after a long time: Edge's sleeping tabs and efficiency mode are off for Lantern Delve's windows, and a buddy that stops responding, or that the PC just woke up with, gets swapped for a fresh one
+- ✅ 🚻 Bathroom breaks: one tap in the study buddy (or the main window's bar) pauses the clock with nothing lost (no Light, no break time, no combo), and it picks up again by itself when you're back at the computer. Wick's "what's going on?" check-ins have a 🚻 answer too, and it gives back any Light the quiet stretch cost
 - ✅ Fairer excuses: Roblox Studio and other tools for making games and art no longer count as games, free sessions accept any real work (making a game, coding, a job), and the excuse check understands reasons like "I'm making a game, not playing for fun"
 - ✅ Late nights count for the right day: Settings → Focus rules → "A new day starts at" (midnight to 6 AM). Habits, daily quests, streaks and study cards count anything before then as the day before, and the Today tab says so ("Until 4 AM, today still counts as Thursday")
 - ✅ No more black windows: a buddy that was minimized for a while comes back up as a fresh window, both windows report the frames they draw so one that's up but showing nothing gets replaced within seconds, and if fresh windows stay black too, Lantern Delve restarts its windows in a safe drawing mode (also a setting)
@@ -48,7 +49,7 @@ _Last updated 2026-11-20._
 
 ## Download
 
-Latest version: **2026.12.01.1**
+Latest version: **2026.12.08.1**
 
 - [Play in your browser](https://github.com/GabeisRandom/lantern-delve/raw/main/Lantern%20Delve%20-%20play%20in%20your%20browser.html): one file, nothing to install. Save it, then open it in Chrome or Edge.
   (A web page can't see your other windows, so focus sessions there run on the honor system, with check-ins.)
